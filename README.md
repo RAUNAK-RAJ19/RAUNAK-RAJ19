@@ -1,30 +1,31 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7C3AED,100:00D4FF&height=220&section=header&text=RAUNAK%20RAJ&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%20%26%20Software%20Enthusiast&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7C3AED,100:00D4FF&height=230&section=header&text=RAUNAK%20RAJ&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20SOFTWARE%20%7C%20INNOVATION&descAlignY=58&descSize=18&animation=twinkling" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=06D6F0&center=true&vCenter=true&width=700&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Full+Stack+%26+Backend+Development+%F0%9F%92%BB;Exploring+GenAI%2C+LLMs+%26+Cloud+%E2%98%81%EF%B8%8F;Turning+Ideas+Into+Real+Projects+%E2%9A%A1" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Full+Stack+%26+Backend+Development+%F0%9F%92%BB;Exploring+GenAI%2C+LLMs+%26+Cloud+%E2%98%81%EF%B8%8F;Turning+Ideas+Into+Real+Projects+%E2%9A%A1" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/RAUNAK-RAJ19">
-<img src="https://komarev.com/ghpvc/?username=RAUNAK-RAJ19&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge"/>
-</a>
-<a href="https://github.com/RAUNAK-RAJ19?tab=followers">
-<img src="https://img.shields.io/github/followers/RAUNAK-RAJ19?label=FOLLOWERS&style=for-the-badge&color=06D6F0"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=RAUNAK-RAJ19&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/RAUNAK-RAJ19?label=FOLLOWERS&style=for-the-badge&color=06D6F0" alt="Followers"/>
 
 </div>
 
 ---
 
-## `whoami` — About Me
+<h2 align="left">⌨️ whoami — About Me</h2>
 
 ```bash
-> Initializing developer profile...
-> Loading skills and projects...
-> Status: Always learning and building.
+┌──(raunak㉿github)-[~]
+└─$ ./initialize_profile.sh
+
+[+] Initializing developer profile...
+[+] Loading AI/ML modules...
+[+] Connecting to cloud infrastructure...
+[+] Building intelligent applications...
+[✓] Status: Always learning and building.
 ```
 
 - 👋 Hi, I'm **Raunak Raj**, from India 🇮🇳
@@ -33,132 +34,151 @@
 - ☁️ Learning Cloud Technologies, AWS and Azure.
 - 🔭 Building practical AI-powered applications and software projects.
 - 💬 Ask me about Python, C++, Backend Development, APIs, ML and GenAI.
-- 🎮 Outside coding: Simulation Games and Bike Riding.
-- 📧 Email: **[rounakraj783@gmail.com](mailto:rounakraj783@gmail.com)**
+- 📫 Email: **[rounakraj783@gmail.com](mailto:rounakraj783@gmail.com)**
+- 🎮 Fun fact: I love Simulation Games and Bike Riding.
 
-## `./tech-stack.sh` — My Tech Arsenal
+---
 
-### Programming Languages
-<p>
+<h2 align="left">⚡ ./tech-stack.sh — My Tech Arsenal</h2>
+
+### 💻 Programming Languages
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,html,css&theme=dark"/>
 </p>
 
-### AI / Machine Learning / Data Science
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark"/>
+### 🤖 AI / Machine Learning / Data Science
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"/>
 </p>
 
 `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Keras` · `Scikit-learn` · `MLflow` · `Jupyter`
 
-### Backend & Frameworks
-<p>
+### ⚙️ Backend & Frontend Development
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,express,react,nextjs&theme=dark"/>
 </p>
 
-### GenAI & Modern AI
+### 🧠 Generative AI & Modern AI
+
 `LLMs` · `RAG` · `LangChain` · `ChromaDB` · `Transformers` · `Hugging Face` · `Groq API`
 
-### Databases & Cloud
-<p>
+### ☁️ Databases & Cloud
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,supabase,aws,azure&theme=dark"/>
 </p>
 
-### DevOps & Development Tools
-<p>
+### 🛠️ DevOps & Development Tools
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,vscode,anaconda,vercel&theme=dark"/>
 </p>
 
-### Data Visualization & Design
+### 🎨 Data Visualization & Design
+
 `Power BI` · `DAX` · `Adobe Photoshop` · `Premiere Pro` · `Canva`
 
 ---
 
-## `./projects.sh` — Featured Projects
+<h2 align="left">🚀 ./projects.sh — Featured Projects</h2>
 
-| Project | Description | Technologies |
-|---|---|---|
-| **Legalese** | AI-powered legal document summarizer with risk analysis | FastAPI, React, Supabase, ChromaDB |
-| **Lumora** | YouTube video summarization and AI chat application | Python, FastAPI, Groq, LLM |
-| **Zenyx** | Full-stack stress prediction application | Flask, Random Forest, HTML/CSS |
-| **Heart Disease Prediction** | ML-based prediction with an interactive interface | Scikit-learn, Streamlit |
+<table>
+<tr>
+<td width="50%">
 
----
+### ⚖️ Legalese
 
-## `./github-stats.sh` — GitHub Analytics
+AI-powered legal document summarizer.
 
-<div align="center">
+- PDF analysis
+- Risk identification
+- Clause extraction
+- Document history
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RAUNAK-RAJ19&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=RAUNAK-RAJ19&theme=tokyonight&hide_border=true"/>
+**Stack:** FastAPI, React, Supabase, ChromaDB
 
-<br/>
+</td>
+<td width="50%">
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAUNAK-RAJ19&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"/>
+### 🎬 Lumora
 
-<br/>
+AI-powered YouTube summarizer.
 
-<img src="https://github-profile-trophy.vercel.app/?username=RAUNAK-RAJ19&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%"/>
+- Video summarization
+- AI-powered chat
+- LLM integration
+- Saved history
 
-</div>
+**Stack:** Python, FastAPI, Groq, LLM
 
----
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-## `./contribution-matrix.sh` — Contribution Snake
+### 🧠 Zenyx
 
-<div align="center">
+Full-stack stress prediction application.
 
-<img src="https://raw.githubusercontent.com/RAUNAK-RAJ19/RAUNAK-RAJ19/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+- Stress prediction
+- ML model integration
+- Interactive interface
 
-</div>
+**Stack:** Flask, Random Forest, HTML, CSS
 
----
+</td>
+<td width="50%">
 
-## `./terminal.sh` — Developer Terminal
+### ❤️ Heart Disease Prediction
 
-<div align="center">
+Machine learning prediction application.
 
-<img src="./ascii-portrait.svg" width="100%" alt="Animated ASCII developer portrait"/>
+- Data preprocessing
+- Classification
+- Model evaluation
+- Interactive Streamlit UI
 
-<br/>
+**Stack:** Python, Scikit-learn, Streamlit
 
-<img src="./info-card.svg" width="100%" alt="Terminal-style developer information card"/>
-
-<br/>
-
-<img src="./contrib-heatmap.svg" width="100%" alt="Live GitHub contribution heatmap"/>
-
-</div>
-
----
-
-## `./3d-contributions.sh` — Contribution Galaxy
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## `connect.sh` — Let's Connect
+<h2 align="center">📊 ./github-stats.sh — GitHub Analytics</h2>
 
 <div align="center">
 
-<a href="mailto:rounakraj783@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 <a href="https://github.com/RAUNAK-RAJ19">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=RAUNAK-RAJ19&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400" alt="GitHub Stats"/>
 </a>
 
-<br/><br/>
+<a href="https://github.com/RAUNAK-RAJ19">
+<img height="180" src="https://streak-stats.demolab.com?user=RAUNAK-RAJ19&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</a>
 
-### ⚡ Code. Create. Innovate. Repeat.
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7C3AED,100:00D4FF&height=120&section=footer" width="100%"/>
+<a href="https://github.com/RAUNAK-RAJ19">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAUNAK-RAJ19&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&cache_seconds=86400" alt="Top Languages"/>
+</a>
 
 </div>
+
+---
+
+<h2 align="center">🏆 ./achievements.sh — GitHub Trophies</h2>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=RAUNAK-RAJ19&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+<h2 align="center">🐍 ./contribution-m
