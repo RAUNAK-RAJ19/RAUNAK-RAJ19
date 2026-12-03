@@ -1,10 +1,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7C3AED,100:00D4FF&height=230&section=header&text=RAUNAK%20RAJ&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20ANALYTICS%20%7C%20AI&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Raunak Raj Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7C3AED,100:00D4FF&height=230&section=header&text=RAUNAK%20RAJ&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20ANALYTICS%20%7C%20AI&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Raunak Raj"/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=750&lines=Exploring+Data+Science+%26+Analytics+%F0%9F%93%8A;Turning+Data+Into+Actionable+Insights+%F0%9F%93%88;Building+Machine+Learning+Models+%F0%9F%A4%96;Exploring+GenAI%2C+LLMs+%26+RAG+%E2%9C%A8;Working+With+PostgreSQL+%26+pgvector" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=750&lines=Exploring+Data+Science+%26+Analytics;Turning+Data+Into+Actionable+Insights;Building+Machine+Learning+Models;Exploring+GenAI%2C+LLMs+%26+RAG;Working+With+PostgreSQL+%26+pgvector" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -16,7 +16,7 @@
 
 ---
 
-<h2>⌨️ whoami — About Me</h2>
+## ⌨️ whoami — About Me
 
 ```bash
 ┌──(raunak㉿github)-[~]
@@ -42,7 +42,7 @@
 
 ---
 
-<h2>📊 ./data-science.sh — My Technical Arsenal</h2>
+## 📊 ./data-science.sh — My Technical Arsenal
 
 ### 🐍 Programming Languages
 
@@ -52,16 +52,12 @@
 
 ### 📈 Data Science & Analytics
 
-<p>
-<img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="Machine Learning"/>
-</p>
-
 `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `SciPy` · `Jupyter Notebook` · `Statistics` · `EDA` · `Feature Engineering` · `Data Cleaning`
 
 ### 🤖 Machine Learning & Deep Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="ML and Deep Learning"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="Machine Learning"/>
 </p>
 
 `Scikit-learn` · `Keras` · `Random Forest` · `Logistic Regression` · `CNN` · `Transformers` · `Model Evaluation` · `MLflow`
@@ -85,7 +81,7 @@
 ### ⚙️ Frameworks & Deployment
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,django,docker&theme=dark" alt="Frameworks and Deployment"/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,django,docker&theme=dark" alt="Frameworks"/>
 </p>
 
 `FastAPI` · `Flask` · `Django` · `Streamlit` · `REST APIs` · `Docker`
@@ -93,14 +89,14 @@
 ### ☁️ Cloud & Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,azure,git,github,linux,vscode,anaconda,vercel&theme=dark" alt="Cloud and Development Tools"/>
+<img src="https://skillicons.dev/icons?i=aws,azure,git,github,linux,vscode,anaconda,vercel&theme=dark" alt="Cloud Tools"/>
 </p>
 
 `AWS` · `Azure` · `Git` · `GitHub` · `VS Code` · `Anaconda`
 
 ---
 
-<h2>🚀 ./projects.sh — Featured Projects</h2>
+## 🚀 ./projects.sh — Featured Projects
 
 <table>
 <tr>
@@ -133,7 +129,6 @@ AI-powered YouTube summarization.
 
 </td>
 </tr>
-
 <tr>
 <td width="50%">
 
@@ -168,49 +163,35 @@ Machine learning classification project.
 
 ---
 
-<h2 align="center">📊 ./github-stats.sh — GitHub Analytics</h2>
+## 📊 ./github-stats.sh — GitHub Analytics
 
 <div align="center">
 
-<a href="https://github.com/RAUNAK-RAJ19">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=RAUNAK-RAJ19&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
-</a>
-
-<a href="https://github.com/RAUNAK-RAJ19">
-<img height="180" src="https://streak-stats.demolab.com?user=RAUNAK-RAJ19&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</a>
+<img src="./github-metrics.svg" width="100%" alt="GitHub Metrics"/>
 
 <br/>
 
-<a href="https://github.com/RAUNAK-RAJ19">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAUNAK-RAJ19&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Top Languages"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=RAUNAK-RAJ19&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-<h2 align="center">🏆 ./achievements.sh — GitHub Trophies</h2>
+## 🐍 ./contribution-matrix.sh — Contribution Snake
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=RAUNAK-RAJ19&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Trophies"/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RAUNAK-RAJ19/RAUNAK-RAJ19/output/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RAUNAK-RAJ19/RAUNAK-RAJ19/output/github-contribution-grid-snake.svg"/>
+<img src="https://raw.githubusercontent.com/RAUNAK-RAJ19/RAUNAK-RAJ19/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+</picture>
 
 </div>
 
 ---
 
-<h2 align="center">🐍 ./contribution-matrix.sh — Contribution Snake</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/RAUNAK-RAJ19/RAUNAK-RAJ19/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
-<h2 align="center">💻 ./developer-terminal.sh — Developer Profile</h2>
+## 💻 ./developer-terminal.sh — Developer Profile
 
 <div align="center">
 
@@ -219,7 +200,7 @@ Machine learning classification project.
 ║             RAUNAK RAJ // SYSTEM             ║
 ╠══════════════════════════════════════════════╣
 ║  ROLE       : Data Science & Analytics       ║
-║  LOCATION   : India 🇮🇳                      ║
+║  LOCATION   : India                          ║
 ║  FOCUS      : ML / GenAI / Data Analytics    ║
 ║  DATABASE   : PostgreSQL / pgvector          ║
 ║  INTERESTS  : AI / RAG / Cloud Computing     ║
@@ -231,7 +212,7 @@ Machine learning classification project.
 
 ---
 
-<h2 align="center">🌐 connect.sh — Let's Connect</h2>
+## 🌐 connect.sh — Let's Connect
 
 <div align="center">
 
