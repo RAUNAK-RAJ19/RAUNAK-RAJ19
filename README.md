@@ -1,33 +1,164 @@
-# 💫 Hi 👋, I'm Raunak Raj
-Aspiring Data Scientist || AI/ML Learner || Cloud Learner From India 🇮🇳
+ <div align="center">
 
-Email Me 👉 ✉️ **rounakraj783@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7C3AED,100:00D4FF&height=220&section=header&text=RAUNAK%20RAJ&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%20%26%20Software%20Enthusiast&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
 
-- 🔭 **I’m currently working on: Personal Projects in AI/ML, Data Science
-- 🌱 **I’m currently learning: GenAI, LLM, AWS
-- 💬 **Ask me about: Python, ML Projects, GenAI & Deployment
-- 📫 **How to reach me:** rounakraj783@gmail.com
-- ⚡ **Fun fact:** I Love Simulation Games and Bike Riding
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rounakraj783@gmail.com) 
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=06D6F0&center=true&vCenter=true&width=700&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Full+Stack+%26+Backend+Development+%F0%9F%92%BB;Exploring+GenAI%2C+LLMs+%26+Cloud+%E2%98%81%EF%B8%8F;Turning+Ideas+Into+Real+Projects+%E2%9A%A1" alt="Typing SVG"/>
+</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=RAUNAK-RAJ19&theme=codeSTACKr&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=RAUNAK-RAJ19&theme=codeSTACKr&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=RAUNAK-RAJ19&theme=codeSTACKr&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=RAUNAK-RAJ19&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<a href="https://github.com/RAUNAK-RAJ19">
+<img src="https://komarev.com/ghpvc/?username=RAUNAK-RAJ19&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge"/>
+</a>
+<a href="https://github.com/RAUNAK-RAJ19?tab=followers">
+<img src="https://img.shields.io/github/followers/RAUNAK-RAJ19?label=FOLLOWERS&style=for-the-badge&color=06D6F0"/>
+</a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=RAUNAK-RAJ19&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=RAUNAK-RAJ19&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `whoami` — About Me
+
+```bash
+> Initializing developer profile...
+> Loading skills and projects...
+> Status: Always learning and building.
+```
+
+- 👋 Hi, I'm **Raunak Raj**, from India 🇮🇳
+- 💻 Interested in Software Development, AI/ML and Full-Stack Engineering.
+- 🤖 Exploring Generative AI, LLMs, RAG and Transformer architectures.
+- ☁️ Learning Cloud Technologies, AWS and Azure.
+- 🔭 Building practical AI-powered applications and software projects.
+- 💬 Ask me about Python, C++, Backend Development, APIs, ML and GenAI.
+- 🎮 Outside coding: Simulation Games and Bike Riding.
+- 📧 Email: **[rounakraj783@gmail.com](mailto:rounakraj783@gmail.com)**
+
+## `./tech-stack.sh` — My Tech Arsenal
+
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,html,css&theme=dark"/>
+</p>
+
+### AI / Machine Learning / Data Science
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark"/>
+</p>
+
+`Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Keras` · `Scikit-learn` · `MLflow` · `Jupyter`
+
+### Backend & Frameworks
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,express,react,nextjs&theme=dark"/>
+</p>
+
+### GenAI & Modern AI
+`LLMs` · `RAG` · `LangChain` · `ChromaDB` · `Transformers` · `Hugging Face` · `Groq API`
+
+### Databases & Cloud
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,supabase,aws,azure&theme=dark"/>
+</p>
+
+### DevOps & Development Tools
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,vscode,anaconda,vercel&theme=dark"/>
+</p>
+
+### Data Visualization & Design
+`Power BI` · `DAX` · `Adobe Photoshop` · `Premiere Pro` · `Canva`
+
+---
+
+## `./projects.sh` — Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| **Legalese** | AI-powered legal document summarizer with risk analysis | FastAPI, React, Supabase, ChromaDB |
+| **Lumora** | YouTube video summarization and AI chat application | Python, FastAPI, Groq, LLM |
+| **Zenyx** | Full-stack stress prediction application | Flask, Random Forest, HTML/CSS |
+| **Heart Disease Prediction** | ML-based prediction with an interactive interface | Scikit-learn, Streamlit |
+
+---
+
+## `./github-stats.sh` — GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RAUNAK-RAJ19&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=RAUNAK-RAJ19&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAUNAK-RAJ19&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=RAUNAK-RAJ19&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%"/>
+
+</div>
+
+---
+
+## `./contribution-matrix.sh` — Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/RAUNAK-RAJ19/RAUNAK-RAJ19/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+## `./terminal.sh` — Developer Terminal
+
+<div align="center">
+
+<img src="./ascii-portrait.svg" width="100%" alt="Animated ASCII developer portrait"/>
+
+<br/>
+
+<img src="./info-card.svg" width="100%" alt="Terminal-style developer information card"/>
+
+<br/>
+
+<img src="./contrib-heatmap.svg" width="100%" alt="Live GitHub contribution heatmap"/>
+
+</div>
+
+---
+
+## `./3d-contributions.sh` — Contribution Galaxy
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
+
+</div>
+
+---
+
+## `connect.sh` — Let's Connect
+
+<div align="center">
+
+<a href="mailto:rounakraj783@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/RAUNAK-RAJ19">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### ⚡ Code. Create. Innovate. Repeat.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7C3AED,100:00D4FF&height=120&section=footer" width="100%"/>
+
+</div>
