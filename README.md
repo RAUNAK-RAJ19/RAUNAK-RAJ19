@@ -36,6 +36,7 @@
 - 🗄️ Working with PostgreSQL, pgvector and vector databases.
 - ☁️ Exploring Cloud Technologies, AWS and Azure.
 - 🔭 Building practical AI/ML and data-driven applications.
+- 🔍 raunakraj.me
 - 💬 Ask me about Python, SQL, EDA, Machine Learning, GenAI and Data Analytics.
 - 📫 Email: [rounakraj783@gmail.com](mailto:rounakraj783@gmail.com)
 - 🎮 Fun fact: I love Simulation Games and Bike Riding.
